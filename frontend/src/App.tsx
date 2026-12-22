@@ -11,6 +11,7 @@ import Sales         from './pages/Sales';
 import ForgotPassword from './pages/ForgotPassword';
 import ResetPassword  from './pages/ResetPassword';
 import PurchaseOrders from './pages/PurchaseOrders';
+import InventoryAlerts from './pages/InventoryAlerts';
 
 function Guard({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="products"   element={<Products />} />
           <Route path="sales"      element={<Sales />} />
           <Route path="purchase-orders" element={<PurchaseOrders />} />
+          <Route path="inventory-alerts" element={<InventoryAlerts />} />
         </Route>
       </Routes>
     </AuthProvider>
