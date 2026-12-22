@@ -128,7 +128,7 @@ export const getLowStockProducts = catchAsync(async (_req: AuthRequest, res: Res
   const products = await Product.find({
     isActive: true,
     $expr: { $lte: ["$stock", "$minStock"] }
-  }).populate("category", "name");
+  }).populate("category", "name").populate("supplier", "name");
 
   res.status(200).json({ success: true, data: products });
 });
