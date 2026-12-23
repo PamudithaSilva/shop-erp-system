@@ -8,6 +8,7 @@ import {
   UsersIcon,
   TagIcon,
   TruckIcon,
+  ExclamationTriangleIcon,
   ArrowRightOnRectangleIcon,
   XMarkIcon,
   ChevronLeftIcon,
@@ -35,6 +36,7 @@ const navGroups: NavGroup[] = [
     label: 'Inventory & Catalog',
     items: [
       { to: '/products',   icon: CubeIcon,  label: 'Products' },
+      { to: '/inventory-alerts', icon: ExclamationTriangleIcon, label: 'Stock Alerts' },
       { to: '/categories', icon: TagIcon,   label: 'Categories' },
       { to: '/suppliers',  icon: TruckIcon, label: 'Suppliers' }
     ]
